@@ -1,0 +1,45 @@
+# 의존성
+node_modules/
+.pnpm-store/
+
+# Next.js 빌드 결과
+.next/
+out/
+build/
+dist/
+next-env.d.ts
+*.tsbuildinfo
+
+# 환경 변수와 API 키
+.env
+.env.*
+!.env.example
+
+# 개인 금융 자료
+data/
+*.sqlite
+*.sqlite3
+*.db
+
+# 시험 결과
+coverage/
+
+# 로그
+*.log
+npm-debug.log*
+pnpm-debug.log*
+
+# 배포 도구
+.vercel/
+
+# 편집기와 운영체제
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# 에이전트 규칙 파일과 작업 상태
+AGENTS.md
+CLAUDE.md
+.omc/
+.claude/settings.local.json
